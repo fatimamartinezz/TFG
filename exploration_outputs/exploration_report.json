@@ -1,0 +1,23 @@
+[
+  {
+    "split": "train",
+    "images": 23431,
+    "annotations": 117155,
+    "with_text": 14701,
+    "without_text": 8730
+  },
+  {
+    "split": "val",
+    "images": 7750,
+    "annotations": 38750,
+    "with_text": 5018,
+    "without_text": 2732
+  },
+  {
+    "split": "test",
+    "images": 8000,
+    "annotations": 0,
+    "with_text": 5093,
+    "without_text": 2907
+  }
+]
