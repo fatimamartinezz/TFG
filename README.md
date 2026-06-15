@@ -40,6 +40,11 @@ este repositorio y deben obtenerse o generarse de forma independiente:
 Las carpetas `cleaned_data/` y `exploration_outputs/` también se generan
 automáticamente al ejecutar los scripts correspondientes.
 
+## Archivos incluidos en el repositorio
+| `exploration_outputs/` | figuras y resultados de exploración del dataset |
+
+| `test_predictions/` | Captions generadas sobre test | Generado por `generate_test_captions.py` |
+
 ## Estructura general
 
 Las carpetas principales del proyecto son:
