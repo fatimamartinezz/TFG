@@ -1,0 +1,26 @@
+{
+  "train": {
+    "original_images": 23431,
+    "valid_images": 23431,
+    "invalid_images": 0,
+    "annotations": 117155,
+    "images_with_text": 14701,
+    "images_without_text": 8730
+  },
+  "val": {
+    "original_images": 7750,
+    "valid_images": 7750,
+    "invalid_images": 0,
+    "annotations": 38750,
+    "images_with_text": 5018,
+    "images_without_text": 2732
+  },
+  "test": {
+    "original_images": 8000,
+    "valid_images": 8000,
+    "invalid_images": 0,
+    "annotations": 0,
+    "images_with_text": 5093,
+    "images_without_text": 2907
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "train": {
+    "images": 23431,
+    "caption_rows": 100575,
+    "images_with_caption": 22866,
+    "images_without_caption_after_filter": 565,
+    "output_file": "/Users/fatimamartinez/Desktop/TFG/vizwiz/cleaned_data/train_captions.csv"
+  },
+  "val": {
+    "images": 7750,
+    "caption_rows": 33145,
+    "images_with_caption": 7542,
+    "images_without_caption_after_filter": 208,
+    "output_file": "/Users/fatimamartinez/Desktop/TFG/vizwiz/cleaned_data/val_captions.csv"
+  },
+  "test": {
+    "images": 8000,
+    "caption_rows": 0,
+    "output_file": "/Users/fatimamartinez/Desktop/TFG/vizwiz/cleaned_data/test_images.csv"
+  },
+  "include_rejected": false,
+  "include_precanned": false
+}
