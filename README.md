@@ -36,7 +36,7 @@ este repositorio y deben obtenerse o generarse de forma independiente:
 | `training_outputs_features/` | Checkpoints y pesos del decoder entrenado | Generado por `train_captioning_features.py` |
 | `evaluation_outputs/` | Predicciones y métricas de validación | Generado por `evaluate_caption_metrics.py` y `statistical_test_cider.py` |
 | `test_predictions/` | Captions generadas sobre test | Generado por `generate_test_captions.py` |
-| `cleaned_data/` | algunos archivos |
+| `cleaned_data/` | único archivo no incluido train_clean.json |
 
 Las carpetas `cleaned_data/` y `exploration_outputs/` también se generan
 automáticamente al ejecutar los scripts correspondientes.
@@ -45,8 +45,6 @@ automáticamente al ejecutar los scripts correspondientes.
 | `exploration_outputs/` | figuras y resultados de exploración del dataset |
 
 | `test_predictions/` | Captions generadas sobre test | Generado por `generate_test_captions.py` |
-
-|`cleaned_data/`| . train_captions.csv, val_captions.csv |
 
 ## Estructura general
 
